@@ -1,7 +1,9 @@
 # Node dependencies
 /node_modules
 
-# Production build
+# Next.js build output
+/.next
+/out
 /build
 
 # Test output
