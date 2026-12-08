@@ -12,7 +12,7 @@ export const metadata = {
     title: "Vaibhav Khandelwal · Software Engineer",
     description:
       "Network automation at Ciena and AI tools that show their sources: an MCP server, verified document Q&A and a multi-agent support assistant.",
-    url: "https://humorouswarrior.github.io/Portfolio/",
+    url: "https://humorouswarrior.github.io/",
     type: "website",
   },
   icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/favicon.svg` },

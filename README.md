@@ -1,6 +1,6 @@
 # Portfolio
 
-My personal site: **https://humorouswarrior.github.io/Portfolio/**
+My personal site: **https://humorouswarrior.github.io**
 
 Built with [Next.js](https://nextjs.org) (App Router, static export) and
 [React-Bootstrap](https://react-bootstrap.netlify.app). Every push to `main` is built and published
@@ -11,7 +11,7 @@ to GitHub Pages by [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
 ```bash
 npm install
 npm run dev          # http://localhost:3000, with hot reload
-npm run build        # static site in out/ (served from /Portfolio in production)
+npm run build        # static site in out/
 ```
 
 ## Where things are

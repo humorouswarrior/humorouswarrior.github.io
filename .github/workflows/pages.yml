@@ -1,5 +1,5 @@
 # Build the Next.js site as static files and publish it on GitHub Pages
-# (https://humorouswarrior.github.io/Portfolio/) on every push to main.
+# (https://humorouswarrior.github.io) on every push to main.
 name: Deploy to GitHub Pages
 
 on:
