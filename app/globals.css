@@ -151,6 +151,8 @@ nav.navbar .navbar-nav .nav-link.active { text-decoration: underline; text-decor
 .mini-card:hover::before { width: 100%; }
 .mini-card h4 { font-size: 19px; font-weight: 600; margin-bottom: 8px; }
 .mini-card p { color: var(--muted); font-size: 15px; flex: 1; }
+.mini-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.mini-link:hover { text-decoration: underline; }
 .mini-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-size: 14px; color: var(--amber); }
 
 /* ---------- skills & education ---------- */

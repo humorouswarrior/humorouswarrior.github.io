@@ -1,10 +1,10 @@
 import { Col, Container, Row } from "react-bootstrap";
-import { CRED_DEMO_URL, asset, featured, more } from "../lib/content";
+import { CRED_DEMO_URL, DEMO_URLS, asset, featured, more } from "../lib/content";
 import { External, GitHub } from "./Icons";
 import { Reveal } from "./Reveal";
 
 function Featured({ p, flip }) {
-  const demo = p.demo === "cred" ? CRED_DEMO_URL : null;
+  const demo = p.demo === "cred" ? CRED_DEMO_URL : DEMO_URLS[p.demo] || null;
   return (
     <Row className={`project align-items-center g-4 g-lg-5 ${flip ? "flex-lg-row-reverse" : ""}`}>
       <Col lg={7}>
@@ -71,13 +71,20 @@ export function Projects() {
           {more.map((m, n) => (
             <Col key={m.name} xs={12} sm={6} lg={3}>
               <Reveal delay={n * 80} className="h-100">
-                <a className="mini-card" href={m.href}>
+                <div className="mini-card">
                   <h4>{m.name}</h4>
                   <p>{m.text}</p>
-                  <span className="mini-link">
-                    <GitHub /> Source
+                  <span className="mini-links">
+                    <a className="mini-link" href={m.href}>
+                      <GitHub /> Source
+                    </a>
+                    {DEMO_URLS[m.demo] && (
+                      <a className="mini-link" href={DEMO_URLS[m.demo]}>
+                        Live demo <External />
+                      </a>
+                    )}
                   </span>
-                </a>
+                </div>
               </Reveal>
             </Col>
           ))}
